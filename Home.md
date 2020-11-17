@@ -18,7 +18,8 @@ Tous mes salesforce sont ici: doc, trailhead, tutos, cours, examples, etc.
         <name>RecordType</name>
     </types>
 ```
-`    <types>
+```
+    <types>
         <members>Job_Request__c</members>
         <name>CustomTab</name>
     </types>
@@ -37,4 +38,5 @@ Tous mes salesforce sont ici: doc, trailhead, tutos, cours, examples, etc.
     <types>
         <members>*</members>
         <name>PermissionSet</name>
-    </types>`
+    </types>
+```
