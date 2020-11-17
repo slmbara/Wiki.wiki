@@ -1,8 +1,7 @@
-# Retrieve metadata
+# Retrieve metadata with package.xml
 
 Tous mes salesforce sont ici: doc, trailhead, tutos, cours, examples, etc.
 
-# package.xm
  ```
     <types>
         <members>Opportunity-MTO Opportunity Layout</members>
