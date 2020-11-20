@@ -68,6 +68,6 @@
 
 ** supprimer une scratch org:
 
-‘‘‘
+```
 sfdx force:org:delete -u PkgScratch
-‘‘‘
+```
