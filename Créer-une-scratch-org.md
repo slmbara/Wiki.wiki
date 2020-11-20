@@ -37,7 +37,7 @@ mkdir my_sfdx_project
 cd my_sfdx_project
 ```
 
-> Cloner le projet:
+> Cloner le projet et mettez sur la bonne branche la plus stable:
 
 ```
 git clone https://github.com/trailheadapps/dreamhouse-lwc.git
@@ -59,7 +59,7 @@ sfdx force:org:open
 
 > L’organisation test étant définie comme votre organisation par défaut via l’indicateur -s, le système stocke le jeton d’authentification et s’en sert pour se connecter à votre place. L’indicateur -s vous évite de vous connecter manuellement et de mémoriser des mots de passe.
 
-1. Pousser l'application:
+1. Poussez l'application:
 
 ```
 sfdx force:source:push -u MyGroovyScratchOrg
