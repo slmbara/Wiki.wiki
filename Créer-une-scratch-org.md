@@ -65,3 +65,9 @@
  sfdx force:source:push -u MyGroovyScratchOrg
 ```
 > La source de vérité est la branche master
+
+** supprimer une scratch org:
+
+‘‘‘
+sfdx force:org:delete -u PkgScratch
+‘‘‘
