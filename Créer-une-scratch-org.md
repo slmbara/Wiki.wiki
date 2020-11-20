@@ -4,23 +4,23 @@
 
 > Ou en utilisant la commande sfdx:
 ```
-sfdx force:auth:web:login -d -a mon-alias
+ sfdx force:auth:web:login -d -a mon-alias
 ```
 
 >  Comment changer un alias d'une org:
 
 ```
-sfdx force:alias:set nouveau-nom=mon-adresse@mon-domaine.com 
+ sfdx force:alias:set nouveau-nom=mon-adresse@mon-domaine.com 
 ```
 
 > Comment changer de DevHub par default
 
 ```
-sfdx force:config:set defaultdevhubusername=me@myhub.org
+ sfdx force:config:set defaultdevhubusername=me@myhub.org
 ```
 > Vous pouvez vérifier dans la liste des org connectées en utilisant sfdx:
 ```
-sfdx force:org:list
+ sfdx force:org:list
 ```
 > (U): org actuelle
 
@@ -33,20 +33,20 @@ sfdx force:org:list
 > Ou en utilisant les commandes sfdx:
 
 ```
-mkdir my_sfdx_project
-cd my_sfdx_project
+ mkdir my_sfdx_project
+ cd my_sfdx_project
 ```
 
 > Cloner le projet et mettez sur la bonne branche la plus stable:
 
 ```
-git clone https://github.com/trailheadapps/dreamhouse-lwc.git
+ git clone https://github.com/trailheadapps/dreamhouse-lwc.git
 ```
 
 3. Céez l'organisation scratch et attribuez-lui un alias 
 
 ```
-sfdx force:org:create -s -f config/project-scratch-def.json -a mon-alias
+ sfdx force:org:create -s -f config/project-scratch-def.json -a mon-alias
 ```
 
 > Vous remarquerez qu’il n’y a pas de mot de passe. En effet, Salesforce DX utilise des jetons d’authentification en cache.
@@ -54,7 +54,7 @@ sfdx force:org:create -s -f config/project-scratch-def.json -a mon-alias
 4. Ouvrez l’organisation test que vous venez de créer en exécutant la commande suivante :
 
 ```
-sfdx force:org:open
+ sfdx force:org:open
 ```
 
 > L’organisation test étant définie comme votre organisation par défaut via l’indicateur -s, le système stocke le jeton d’authentification et s’en sert pour se connecter à votre place. L’indicateur -s vous évite de vous connecter manuellement et de mémoriser des mots de passe.
@@ -62,6 +62,6 @@ sfdx force:org:open
 1. Poussez l'application:
 
 ```
-sfdx force:source:push -u MyGroovyScratchOrg
+ sfdx force:source:push -u MyGroovyScratchOrg
 ```
 > La source de vérité est la branche master
