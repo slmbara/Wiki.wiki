@@ -22,6 +22,9 @@ sfdx force:config:set defaultdevhubusername=me@myhub.org
 ```
 sfdx force:org:list
 ```
+> (U): org actuelle
+
+> (D): org par default
 
 2. Création du projet
 
@@ -34,9 +37,9 @@ mkdir my_sfdx_project
 cd my_sfdx_project
 ```
 
-> (U): org actuelle
-
-> (D): org par default
+> Cloner le projet:
+git clone https://github.com/trailheadapps/dreamhouse-lwc.git```
+```
 
 3. Céez l'organisation scratch et attribuez-lui un alias 
 
