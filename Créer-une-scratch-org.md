@@ -38,7 +38,9 @@ cd my_sfdx_project
 ```
 
 > Cloner le projet:
-git clone https://github.com/trailheadapps/dreamhouse-lwc.git```
+
+```
+git clone https://github.com/trailheadapps/dreamhouse-lwc.git
 ```
 
 3. Céez l'organisation scratch et attribuez-lui un alias 
@@ -62,4 +64,4 @@ sfdx force:org:open
 ```
 sfdx force:source:push -u MyGroovyScratchOrg
 ```
-
+> La source de vérité est la branche master
