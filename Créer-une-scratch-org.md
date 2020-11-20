@@ -7,13 +7,13 @@
 sfdx force:auth:web:login -d -a mon-alias
 ```
 
-*  Comment changer un alias d'une org:
+>  Comment changer un alias d'une org:
 
 ```
 sfdx force:alias:set nouveau-nom=mon-adresse@mon-domaine.com 
 ```
 
-* Comment changer de DevHub par default
+> Comment changer de DevHub par default
 
 ```
 sfdx force:config:set defaultdevhubusername=me@myhub.org
