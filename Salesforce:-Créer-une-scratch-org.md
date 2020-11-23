@@ -75,3 +75,13 @@ sfdx force:org:delete -u PkgScratch
 ```
 sfdx force:user:password:generate --targetusername <username> 
 ```
+
+# Modifier de scratch org
+```
+sfdx force:config:set defaultusername=test-xxxxxxxx@example.com
+```
+
+# Modifier de Dev hub par defaut
+```
+sfdx force:auth:web:login --setdefaultdevhubusername --setalias Devxx --instanceurl https://CSxx.salesforce.com
+```
