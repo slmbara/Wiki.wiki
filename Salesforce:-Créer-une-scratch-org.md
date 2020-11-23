@@ -71,3 +71,7 @@
 ```
 sfdx force:org:delete -u PkgScratch
 ```
+# Créer un mot de pass
+```
+sfdx force:user:password:generate --targetusername <username> 
+```
